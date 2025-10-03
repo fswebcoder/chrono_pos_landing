@@ -1,0 +1,121 @@
+---
+import { 
+  ShoppingCart, 
+  BarChart3, 
+  Users, 
+  CreditCard, 
+  Package, 
+  Smartphone,
+  Cloud,
+  Shield,
+  Zap
+} from 'lucide-astro';
+---
+
+<section id="caracteristicas" class="py-20 bg-white">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 animate-fade-in-up">
+      <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
+        Características que <span class="bg-gradient-primary bg-clip-text text-transparent">impulsan</span> tu negocio
+      </h2>
+      <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+        CronoPOS está diseñado para simplificar la gestión de tu negocio con herramientas poderosas e intuitivas
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-20">
+      <div class="group p-6 bg-white rounded-xl border border-gray-200 hover:border-blue-300 hover:shadow-lg transition-all duration-300 animate-fade-in-up">
+        <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4 group-hover:bg-blue-200 transition-colors duration-300">
+          <ShoppingCart size={24} class="text-blue-600" />
+        </div>
+        <h3 class="text-xl font-semibold text-gray-900 mb-2">Ventas Rápidas</h3>
+        <p class="text-gray-600">
+          Procesa ventas de manera eficiente con una interfaz intuitiva y flujos optimizados para cualquier tipo de negocio.
+        </p>
+      </div>
+
+      <div class="group p-6 bg-white rounded-xl border border-gray-200 hover:border-green-300 hover:shadow-lg transition-all duration-300 animate-fade-in-up" style="animation-delay: 0.1s;">
+        <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4 group-hover:bg-green-200 transition-colors duration-300">
+          <BarChart3 size={24} class="text-green-600" />
+        </div>
+        <h3 class="text-xl font-semibold text-gray-900 mb-2">Reportes Avanzados</h3>
+        <p class="text-gray-600">
+          Obtén insights valiosos con reportes detallados de ventas, inventario y rendimiento en tiempo real.
+        </p>
+      </div>
+
+      <div class="group p-6 bg-white rounded-xl border border-gray-200 hover:border-purple-300 hover:shadow-lg transition-all duration-300 animate-fade-in-up" style="animation-delay: 0.2s;">
+        <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4 group-hover:bg-purple-200 transition-colors duration-300">
+          <Users size={24} class="text-purple-600" />
+        </div>
+        <h3 class="text-xl font-semibold text-gray-900 mb-2">Gestión de Clientes</h3>
+        <p class="text-gray-600">
+          Mantén un registro completo de tus clientes, historial de compras y programas de fidelización.
+        </p>
+      </div>
+
+      <div class="group p-6 bg-white rounded-xl border border-gray-200 hover:border-yellow-300 hover:shadow-lg transition-all duration-300 animate-fade-in-up" style="animation-delay: 0.3s;">
+        <div class="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center mb-4 group-hover:bg-yellow-200 transition-colors duration-300">
+          <CreditCard size={24} class="text-yellow-600" />
+        </div>
+        <h3 class="text-xl font-semibold text-gray-900 mb-2">Múltiples Pagos</h3>
+        <p class="text-gray-600">
+          Acepta efectivo, tarjetas, transferencias y pagos digitales. Integración con principales procesadores.
+        </p>
+      </div>
+
+      <div class="group p-6 bg-white rounded-xl border border-gray-200 hover:border-red-300 hover:shadow-lg transition-all duration-300 animate-fade-in-up" style="animation-delay: 0.4s;">
+        <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mb-4 group-hover:bg-red-200 transition-colors duration-300">
+          <Package size={24} class="text-red-600" />
+        </div>
+        <h3 class="text-xl font-semibold text-gray-900 mb-2">Control de Inventario</h3>
+        <p class="text-gray-600">
+          Gestiona tu stock en tiempo real, alertas de productos bajos y control automático de inventario.
+        </p>
+      </div>
+
+      <div class="group p-6 bg-white rounded-xl border border-gray-200 hover:border-indigo-300 hover:shadow-lg transition-all duration-300 animate-fade-in-up" style="animation-delay: 0.5s;">
+        <div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4 group-hover:bg-indigo-200 transition-colors duration-300">
+          <Smartphone size={24} class="text-indigo-600" />
+        </div>
+        <h3 class="text-xl font-semibold text-gray-900 mb-2">App Móvil</h3>
+        <p class="text-gray-600">
+          Accede a tu negocio desde cualquier lugar con nuestra app móvil completa para iOS y Android.
+        </p>
+      </div>
+    </div>
+
+    <div class="bg-gray-50 rounded-2xl p-8 lg:p-12">
+      <div class="text-center mb-12">
+        <h3 class="text-2xl font-bold text-gray-900 mb-4">Y mucho más...</h3>
+        <p class="text-gray-600">Características adicionales que hacen la diferencia</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-4 shadow-md">
+            <Cloud size={28} class="text-blue-600" />
+          </div>
+          <h4 class="font-semibold text-gray-900 mb-2">En la Nube</h4>
+          <p class="text-gray-600 text-sm">Acceso desde cualquier dispositivo, sincronización automática y backups seguros.</p>
+        </div>
+
+        <div class="text-center">
+          <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-4 shadow-md">
+            <Shield size={28} class="text-green-600" />
+          </div>
+          <h4 class="font-semibold text-gray-900 mb-2">Seguro</h4>
+          <p class="text-gray-600 text-sm">Encriptación de datos, cumplimiento PCI DSS y protección avanzada.</p>
+        </div>
+
+        <div class="text-center">
+          <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-4 shadow-md">
+            <Zap size={28} class="text-yellow-600" />
+          </div>
+          <h4 class="font-semibold text-gray-900 mb-2">Rápido</h4>
+          <p class="text-gray-600 text-sm">Procesamiento instantáneo, interfaz optimizada y rendimiento superior.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

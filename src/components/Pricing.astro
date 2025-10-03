@@ -1,0 +1,172 @@
+---
+import { Check, Star } from 'lucide-astro';
+---
+
+<section id="precios" class="py-20 bg-gradient-to-br from-gray-50 to-blue-50">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 animate-fade-in-up">
+      <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
+        Planes que se adaptan a tu <span class="bg-gradient-primary bg-clip-text text-transparent">negocio</span>
+      </h2>
+      <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+        Elige el plan perfecto para tu negocio. Todos incluyen soporte 24/7 y actualizaciones gratuitas.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div class="bg-white rounded-2xl p-8 border border-gray-200 hover:border-blue-300 transition-all duration-300 animate-fade-in-up">
+        <div class="text-center mb-8">
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Básico</h3>
+          <p class="text-gray-600 mb-4">Perfecto para empezar</p>
+          <div class="text-4xl font-bold text-gray-900 mb-2">
+            $29
+            <span class="text-lg font-normal text-gray-600">/mes</span>
+          </div>
+          <p class="text-sm text-gray-500">Facturación mensual</p>
+        </div>
+
+        <ul class="space-y-4 mb-8">
+          <li class="flex items-center">
+            <Check size={20} class="text-green-500 mr-3" />
+            <span class="text-gray-700">Hasta 1,000 transacciones/mes</span>
+          </li>
+          <li class="flex items-center">
+            <Check size={20} class="text-green-500 mr-3" />
+            <span class="text-gray-700">1 usuario</span>
+          </li>
+          <li class="flex items-center">
+            <Check size={20} class="text-green-500 mr-3" />
+            <span class="text-gray-700">Reportes básicos</span>
+          </li>
+          <li class="flex items-center">
+            <Check size={20} class="text-green-500 mr-3" />
+            <span class="text-gray-700">Soporte por email</span>
+          </li>
+          <li class="flex items-center">
+            <Check size={20} class="text-green-500 mr-3" />
+            <span class="text-gray-700">App móvil</span>
+          </li>
+        </ul>
+
+        <button class="w-full bg-gray-900 text-white py-3 rounded-lg font-semibold hover:bg-gray-800 transition-colors duration-200">
+          Comenzar Gratis
+        </button>
+      </div>
+
+      <div class="bg-white rounded-2xl p-8 border-2 border-blue-500 relative hover:border-blue-600 transition-all duration-300 animate-fade-in-up transform scale-105" style="animation-delay: 0.1s;">
+        <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+          <div class="bg-gradient-primary text-white px-4 py-1 rounded-full text-sm font-medium flex items-center">
+            <Star size={16} class="mr-1" />
+            Más Popular
+          </div>
+        </div>
+
+        <div class="text-center mb-8">
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Profesional</h3>
+          <p class="text-gray-600 mb-4">Para negocios en crecimiento</p>
+          <div class="text-4xl font-bold text-gray-900 mb-2">
+            $79
+            <span class="text-lg font-normal text-gray-600">/mes</span>
+          </div>
+          <p class="text-sm text-gray-500">Facturación mensual</p>
+        </div>
+
+        <ul class="space-y-4 mb-8">
+          <li class="flex items-center">
+            <Check size={20} class="text-green-500 mr-3" />
+            <span class="text-gray-700">Hasta 10,000 transacciones/mes</span>
+          </li>
+          <li class="flex items-center">
+            <Check size={20} class="text-green-500 mr-3" />
+            <span class="text-gray-700">5 usuarios</span>
+          </li>
+          <li class="flex items-center">
+            <Check size={20} class="text-green-500 mr-3" />
+            <span class="text-gray-700">Reportes avanzados</span>
+          </li>
+          <li class="flex items-center">
+            <Check size={20} class="text-green-500 mr-3" />
+            <span class="text-gray-700">Soporte prioritario</span>
+          </li>
+          <li class="flex items-center">
+            <Check size={20} class="text-green-500 mr-3" />
+            <span class="text-gray-700">Integración con contabilidad</span>
+          </li>
+          <li class="flex items-center">
+            <Check size={20} class="text-green-500 mr-3" />
+            <span class="text-gray-700">API personalizada</span>
+          </li>
+        </ul>
+
+        <button class="w-full bg-gradient-primary text-white py-3 rounded-lg font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-200">
+          Comenzar Prueba
+        </button>
+      </div>
+
+      <div class="bg-white rounded-2xl p-8 border border-gray-200 hover:border-purple-300 transition-all duration-300 animate-fade-in-up" style="animation-delay: 0.2s;">
+        <div class="text-center mb-8">
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Empresarial</h3>
+          <p class="text-gray-600 mb-4">Para grandes empresas</p>
+          <div class="text-4xl font-bold text-gray-900 mb-2">
+            $199
+            <span class="text-lg font-normal text-gray-600">/mes</span>
+          </div>
+          <p class="text-sm text-gray-500">Facturación mensual</p>
+        </div>
+
+        <ul class="space-y-4 mb-8">
+          <li class="flex items-center">
+            <Check size={20} class="text-green-500 mr-3" />
+            <span class="text-gray-700">Transacciones ilimitadas</span>
+          </li>
+          <li class="flex items-center">
+            <Check size={20} class="text-green-500 mr-3" />
+            <span class="text-gray-700">Usuarios ilimitados</span>
+          </li>
+          <li class="flex items-center">
+            <Check size={20} class="text-green-500 mr-3" />
+            <span class="text-gray-700">Reportes personalizados</span>
+          </li>
+          <li class="flex items-center">
+            <Check size={20} class="text-green-500 mr-3" />
+            <span class="text-gray-700">Soporte dedicado 24/7</span>
+          </li>
+          <li class="flex items-center">
+            <Check size={20} class="text-green-500 mr-3" />
+            <span class="text-gray-700">Múltiples sucursales</span>
+          </li>
+          <li class="flex items-center">
+            <Check size={20} class="text-green-500 mr-3" />
+            <span class="text-gray-700">Integración personalizada</span>
+          </li>
+        </ul>
+
+        <button class="w-full bg-purple-600 text-white py-3 rounded-lg font-semibold hover:bg-purple-700 transition-colors duration-200">
+          Contactar Ventas
+        </button>
+      </div>
+    </div>
+
+    <div class="mt-20 text-center">
+      <h3 class="text-2xl font-bold text-gray-900 mb-8">Preguntas Frecuentes</h3>
+      <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <div class="text-left">
+          <h4 class="font-semibold text-gray-900 mb-2">¿Puedo cambiar de plan en cualquier momento?</h4>
+          <p class="text-gray-600">Sí, puedes actualizar o degradar tu plan en cualquier momento desde tu panel de control.</p>
+        </div>
+        <div class="text-left">
+          <h4 class="font-semibold text-gray-900 mb-2">¿Hay costos de configuración?</h4>
+          <p class="text-gray-600">No, no hay costos de configuración. Solo pagas la suscripción mensual de tu plan elegido.</p>
+        </div>
+        <div class="text-left">
+          <h4 class="font-semibold text-gray-900 mb-2">¿Incluye soporte técnico?</h4>
+          <p class="text-gray-600">Todos los planes incluyen soporte técnico. Los planes superiores tienen soporte prioritario.</p>
+        </div>
+        <div class="text-left">
+          <h4 class="font-semibold text-gray-900 mb-2">¿Hay período de prueba gratuito?</h4>
+          <p class="text-gray-600">Sí, ofrecemos 14 días de prueba gratuita en todos los planes sin necesidad de tarjeta de crédito.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,89 @@
+---
+import { Menu, X } from 'lucide-astro';
+---
+
+<header class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-200/50 transition-all duration-300">
+  <nav class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16">
+      <div class="flex items-center space-x-3">
+        <img src="/logo.png" alt="ChronoSoft Logo" class="h-10 w-auto">
+        <span class="text-xl font-bold text-gray-900">ChronoPOS</span>
+      </div>
+
+      <div class="hidden md:flex items-center space-x-8">
+        <a href="#inicio" class="text-gray-700 hover:text-blue-600 transition-colors duration-200 font-medium">
+          Inicio
+        </a>
+        <a href="#caracteristicas" class="text-gray-700 hover:text-blue-600 transition-colors duration-200 font-medium">
+          Características
+        </a>
+        <a href="#precios" class="text-gray-700 hover:text-blue-600 transition-colors duration-200 font-medium">
+          Precios
+        </a>
+        <a href="#contacto" class="text-gray-700 hover:text-blue-600 transition-colors duration-200 font-medium">
+          Contacto
+        </a>
+        <button class="bg-gradient-primary text-white px-6 py-2 rounded-lg font-medium hover:shadow-lg transform hover:scale-105 transition-all duration-200">
+          Prueba Gratis
+        </button>
+      </div>
+
+      <div class="md:hidden">
+        <button 
+          id="mobile-menu-button"
+          class="text-gray-700 hover:text-blue-600 transition-colors duration-200"
+          aria-label="Abrir menú"
+        >
+          <Menu size={24} />
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="md:hidden hidden">
+      <div class="px-2 pt-2 pb-3 space-y-1 bg-white border-t border-gray-200">
+        <a href="#inicio" class="block px-3 py-2 text-gray-700 hover:text-blue-600 transition-colors duration-200 font-medium">
+          Inicio
+        </a>
+        <a href="#caracteristicas" class="block px-3 py-2 text-gray-700 hover:text-blue-600 transition-colors duration-200 font-medium">
+          Características
+        </a>
+        <a href="#precios" class="block px-3 py-2 text-gray-700 hover:text-blue-600 transition-colors duration-200 font-medium">
+          Precios
+        </a>
+        <a href="#contacto" class="block px-3 py-2 text-gray-700 hover:text-blue-600 transition-colors duration-200 font-medium">
+          Contacto
+        </a>
+        <button class="w-full mt-4 bg-gradient-primary text-white px-6 py-2 rounded-lg font-medium hover:shadow-lg transition-all duration-200">
+          Prueba Gratis
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<script>
+  const mobileMenuButton = document.getElementById('mobile-menu-button');
+  const mobileMenu = document.getElementById('mobile-menu');
+  
+  if (mobileMenuButton && mobileMenu) {
+    mobileMenuButton.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  }
+
+  const mobileLinks = mobileMenu?.querySelectorAll('a');
+  mobileLinks?.forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu!.classList.add('hidden');
+    });
+  });
+
+  window.addEventListener('scroll', () => {
+    const header = document.querySelector('header');
+    if (window.scrollY > 100) {
+      header?.classList.add('shadow-lg');
+    } else {
+      header?.classList.remove('shadow-lg');
+    }
+  });
+</script>
